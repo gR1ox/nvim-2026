@@ -3,6 +3,7 @@ vim.g.mapleader = " "
 require("gr1ox.lazy_init")
 require("gr1ox.remap")
 require("gr1ox.set")
+require("gr1ox.autocmds")
 
 local autocmd = vim.api.nvim_create_autocmd
 
