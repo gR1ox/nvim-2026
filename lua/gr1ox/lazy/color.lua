@@ -1,5 +1,5 @@
 function ColorMyPencils(color)
-    color = "gruvbox"
+    color = "rose-pine"
     vim.cmd.colorscheme(color)
 
     vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
@@ -8,10 +8,10 @@ end
 
 
 return {
-    "ellisonleao/gruvbox.nvim",
-    name = "gruvbox",
+    "rose-pine/neovim",
+    name = "rose-pine",
     config = function()
-        require("gruvbox").setup({
+        require("rose-pine").setup({
             terminal_colors = true, -- add neovim terminal colors
             undercurl = true,
             underline = false,
