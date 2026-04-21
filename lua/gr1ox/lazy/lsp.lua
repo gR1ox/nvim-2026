@@ -157,6 +157,7 @@ return {
         })
 
         vim.diagnostic.config({
+            update_in_insert = true,  -- uncomment if you want live diagnostics
             float = {
                 focusable = false,
                 style = "minimal",
